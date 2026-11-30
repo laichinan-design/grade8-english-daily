@@ -1,0 +1,259 @@
+{
+  "date": "2026-11-30",
+  "title": "A New Exchange Student in Our Class",
+  "level": "國中二~三年級 (Grade 8-9)",
+  "note": "",
+  "passage": "Last Monday, a new exchange student named Oliver joined our class. He comes from Canada, and this is his first time staying in Taiwan for a whole semester.\nAt first, I didn't know where he came from, so I asked him a lot of questions during lunch. Oliver told me that the weather in his hometown is much colder than here, and the winter there is the harshest season of the year.\nHe used to ride his bike to school every day in Canada, but now he takes the MRT and is slowly getting used to it, because the traffic in Taipei is busier than he expected.\nOliver seems curious about everything. He wonders why so many students stay at school until five o'clock, and he asked me if Taiwanese students usually go to cram school after regular classes. I explained that studying hard is quite common here, especially before big exams.\nYesterday, our teacher paired us up for a group project, and Oliver chose me as his partner. We decided to introduce both of our cultures. I told him about traditional Taiwanese snacks, and he shared stories about ice hockey, which is the most popular sport in his country.\nAlthough Oliver sometimes feels homesick, he said making new friends here has made the adjustment easier. Even unfamiliar food doesn't scare him, and I think he is braver than most new students because he isn't afraid to speak up in class.\nBy the end of the week, Oliver had become one of the friendliest people in our class, and I was glad that I asked him those questions on the very first day.",
+  "vocab": [
+    {
+      "w": "exchange student",
+      "pos": "phrase",
+      "d": "交換學生",
+      "example": "Oliver is an exchange student from Canada."
+    },
+    {
+      "w": "hometown",
+      "pos": "n.",
+      "d": "家鄉",
+      "example": "My hometown is famous for its night market."
+    },
+    {
+      "w": "harsh",
+      "pos": "adj.",
+      "d": "嚴峻的；嚴苛的",
+      "example": "Winter can be harsh in the mountains."
+    },
+    {
+      "w": "expect",
+      "pos": "v.",
+      "d": "預期；期待",
+      "example": "I didn't expect the test to be so hard."
+    },
+    {
+      "w": "cram school",
+      "pos": "phrase",
+      "d": "補習班",
+      "example": "Many students go to cram school after dinner."
+    },
+    {
+      "w": "adjustment",
+      "pos": "n.",
+      "d": "適應；調整",
+      "example": "Moving to a new country takes a lot of adjustment."
+    },
+    {
+      "w": "homesick",
+      "pos": "adj.",
+      "d": "想家的",
+      "example": "She felt homesick during her first week abroad."
+    },
+    {
+      "w": "unfamiliar",
+      "pos": "adj.",
+      "d": "不熟悉的",
+      "example": "The menu looked unfamiliar, so he asked for help."
+    },
+    {
+      "w": "friendly",
+      "pos": "adj.",
+      "d": "友善的",
+      "example": "Our new classmate is very friendly to everyone."
+    },
+    {
+      "w": "partner",
+      "pos": "n.",
+      "d": "夥伴；搭檔",
+      "example": "Oliver chose me as his partner for the project."
+    },
+    {
+      "w": "curious",
+      "pos": "adj.",
+      "d": "好奇的",
+      "example": "Oliver is curious about Taiwanese culture."
+    },
+    {
+      "w": "traffic",
+      "pos": "n.",
+      "d": "交通；車流量",
+      "example": "The traffic in Taipei gets busy after school."
+    }
+  ],
+  "grammar": [
+    "比較級與最高級形容詞：短音節形容詞用「adj+er than」表比較、「the+adj+est」表最高級；較長的形容詞則用「more+adj+than」、「the most+adj」。例：The weather is colder than here. / The traffic is busier than he expected. / Winter is the harshest season of the year. / He is braver than most new students. / Oliver had become one of the friendliest people in our class。",
+    "used to + 原形動詞 vs. be/get used to + V-ing(或名詞)：「used to+原形」表示過去的習慣或狀態、現在已不再如此；「be/get used to+V-ing/名詞」則表示「習慣於」現在正在做的事。例：He used to ride his bike to school every day in Canada.(過去習慣，現在已不同) / He is slowly getting used to taking the MRT.(漸漸習慣現在的新生活)。",
+    "間接問句(Embedded Questions)：當 wh- 問句或 Yes/No 問句被包在另一句話中作為受詞子句時，子句內要還原為「主詞+動詞」的肯定句語序，不可倒裝；Yes/No 問句則用 if 或 whether 連接。例：I didn't know where he came from.(非 where did he come from) / He asked me if Taiwanese students usually go to cram school after regular classes."
+  ],
+  "sections": {
+    "reading": [
+      {
+        "q": "Where does Oliver come from?",
+        "opts": [
+          "The United States",
+          "Canada",
+          "Australia",
+          "the UK"
+        ],
+        "a": 1,
+        "ex": "文中提到「He comes from Canada」，所以 Oliver 來自加拿大。"
+      },
+      {
+        "q": "How did Oliver use to go to school in Canada, and how does he go now?",
+        "opts": [
+          "He used to walk; now he rides a bike",
+          "He used to ride his bike; now he takes the MRT",
+          "He used to take the bus; now he walks",
+          "He used to drive; now he takes a taxi"
+        ],
+        "a": 1,
+        "ex": "文中提到「He used to ride his bike to school every day in Canada, but now he takes the MRT」，答案是以前騎腳踏車、現在搭捷運。"
+      },
+      {
+        "q": "What did Oliver ask the narrator about Taiwanese students?",
+        "opts": [
+          "Whether they like ice hockey",
+          "Whether they usually go to cram school after regular classes",
+          "Whether they ride the MRT every day",
+          "Whether they feel homesick"
+        ],
+        "a": 1,
+        "ex": "文中提到「he asked me if Taiwanese students usually go to cram school after regular classes」，答案是是否上補習班。"
+      },
+      {
+        "q": "What did Oliver and the narrator decide to do for their group project?",
+        "opts": [
+          "Play ice hockey together",
+          "Introduce both of their cultures",
+          "Visit a night market",
+          "Write a report about the MRT"
+        ],
+        "a": 1,
+        "ex": "文中提到「We decided to introduce both of our cultures」，答案是介紹兩人各自的文化。"
+      },
+      {
+        "q": "How does the narrator describe Oliver by the end of the week?",
+        "opts": [
+          "Shy and quiet",
+          "Homesick and sad",
+          "One of the friendliest people in the class",
+          "Too busy to make friends"
+        ],
+        "a": 2,
+        "ex": "文末提到「Oliver had become one of the friendliest people in our class」，答案是他成為班上最友善的人之一。"
+      }
+    ],
+    "grammar": [
+      {
+        "q": "The weather in Canada is much ___ than in Taiwan during winter.",
+        "opts": [
+          "cold",
+          "colder",
+          "coldest",
+          "more cold"
+        ],
+        "a": 1,
+        "ex": "兩者比較要用比較級「adj+er than」，cold 是單音節形容詞，故選 colder。"
+      },
+      {
+        "q": "Winter is ___ season of the year in his hometown.",
+        "opts": [
+          "harsh",
+          "harsher",
+          "the harshest",
+          "more harsh"
+        ],
+        "a": 2,
+        "ex": "表示「最...」要用最高級「the+adj+est」，故選 the harshest。"
+      },
+      {
+        "q": "Oliver ___ ride his bike to school in Canada, but now he takes the MRT.",
+        "opts": [
+          "is used to",
+          "used to",
+          "is using to",
+          "use to"
+        ],
+        "a": 1,
+        "ex": "「used to+原形動詞」表示過去的習慣、現在已不再如此，故選 used to。"
+      },
+      {
+        "q": "He is slowly ___ taking the MRT every day in Taipei.",
+        "opts": [
+          "used to",
+          "getting used to",
+          "use to",
+          "get use to"
+        ],
+        "a": 1,
+        "ex": "「get used to+V-ing」表示漸漸習慣現在的事，故選 getting used to。"
+      },
+      {
+        "q": "Choose the sentence with the correct word order for an embedded question.",
+        "opts": [
+          "I didn't know where did he come from.",
+          "I didn't know where he came from.",
+          "I didn't know where came he from.",
+          "I didn't know from where he did come."
+        ],
+        "a": 1,
+        "ex": "間接問句中子句要還原為「主詞+動詞」的肯定句語序，不可倒裝，故選 I didn't know where he came from。"
+      }
+    ],
+    "vocab": [
+      {
+        "q": "Which word means \"交換學生\"?",
+        "opts": [
+          "partner",
+          "exchange student",
+          "hometown",
+          "cram school"
+        ],
+        "a": 1,
+        "ex": "exchange student 意思是「交換學生」，故選此答案。"
+      },
+      {
+        "q": "She felt ___ during her first week studying abroad.",
+        "opts": [
+          "curious",
+          "friendly",
+          "homesick",
+          "harsh"
+        ],
+        "a": 2,
+        "ex": "homesick 意思是「想家的」，第一週在國外容易想家，故選 homesick。"
+      },
+      {
+        "q": "Moving to a new country takes a lot of ___.",
+        "opts": [
+          "adjustment",
+          "traffic",
+          "partner",
+          "expect"
+        ],
+        "a": 0,
+        "ex": "adjustment 意思是「適應；調整」，搬到新國家需要時間適應，故選 adjustment。"
+      },
+      {
+        "q": "Which word means \"不熟悉的\"?",
+        "opts": [
+          "unfamiliar",
+          "curious",
+          "friendly",
+          "harsh"
+        ],
+        "a": 0,
+        "ex": "unfamiliar 意思是「不熟悉的」，故選此答案。"
+      },
+      {
+        "q": "The ___ in Taipei gets very busy after school ends.",
+        "opts": [
+          "hometown",
+          "partner",
+          "traffic",
+          "adjustment"
+        ],
+        "a": 2,
+        "ex": "traffic 意思是「交通；車流量」，下課後交通容易繁忙，故選 traffic。"
+      }
+    ]
+  }
+}

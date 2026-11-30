@@ -1,258 +1,258 @@
 {
-  "date": "2026-11-27",
-  "title": "Getting Ready for the School Talent Show",
+  "date": "2026-11-30",
+  "title": "A New Exchange Student in Our Class",
   "level": "國中二~三年級 (Grade 8-9)",
   "note": "",
-  "passage": "Our school is going to hold a talent show next Friday, and almost every class wants to join. Mr. Wang, our homeroom teacher, told us, \"This is going to be the most exciting event of the semester!\"\nMy best friend, Tina, who plays the guitar really well, decided to sing an English song with two classmates. Not only will they sing, but they will also dance during the chorus. They have had a rehearsal every day after school for two weeks.\nI don't have much talent for singing or dancing, so I offered to help backstage instead. I'm going to be in charge of the lights and the microphone. Our group leader, who is very organized, made a schedule so that nobody would be late.\nYesterday, something funny happened. During rehearsal, the microphone, which was quite old, suddenly stopped working, and Tina had to finish her song without it. Everyone laughed, but she stayed calm and kept singing bravely. \"The show must go on,\" she said with a smile.\nTonight, we are going to have our final rehearsal before the big day. I feel both nervous and excited. I believe that students who work hard together can create something amazing, no matter how small their roles are.\nIf everything goes well tomorrow, our class will probably win first prize. Even if we don't win, I think we will still remember this experience, because preparing for the show has brought our class closer together.",
+  "passage": "Last Monday, a new exchange student named Oliver joined our class. He comes from Canada, and this is his first time staying in Taiwan for a whole semester.\nAt first, I didn't know where he came from, so I asked him a lot of questions during lunch. Oliver told me that the weather in his hometown is much colder than here, and the winter there is the harshest season of the year.\nHe used to ride his bike to school every day in Canada, but now he takes the MRT and is slowly getting used to it, because the traffic in Taipei is busier than he expected.\nOliver seems curious about everything. He wonders why so many students stay at school until five o'clock, and he asked me if Taiwanese students usually go to cram school after regular classes. I explained that studying hard is quite common here, especially before big exams.\nYesterday, our teacher paired us up for a group project, and Oliver chose me as his partner. We decided to introduce both of our cultures. I told him about traditional Taiwanese snacks, and he shared stories about ice hockey, which is the most popular sport in his country.\nAlthough Oliver sometimes feels homesick, he said making new friends here has made the adjustment easier. Even unfamiliar food doesn't scare him, and I think he is braver than most new students because he isn't afraid to speak up in class.\nBy the end of the week, Oliver had become one of the friendliest people in our class, and I was glad that I asked him those questions on the very first day.",
   "vocab": [
     {
-      "w": "talent",
-      "pos": "n.",
-      "d": "才藝；天賦",
-      "example": "She has a talent for singing."
-    },
-    {
-      "w": "semester",
-      "pos": "n.",
-      "d": "學期",
-      "example": "This is the last month of the semester."
-    },
-    {
-      "w": "chorus",
-      "pos": "n.",
-      "d": "(歌曲的)副歌；合唱",
-      "example": "Everyone sang together during the chorus."
-    },
-    {
-      "w": "backstage",
-      "pos": "adv./n.",
-      "d": "後台",
-      "example": "The dancers waited backstage before the show."
-    },
-    {
-      "w": "in charge of",
+      "w": "exchange student",
       "pos": "phrase",
-      "d": "負責",
-      "example": "Tom is in charge of the class schedule."
+      "d": "交換學生",
+      "example": "Oliver is an exchange student from Canada."
     },
     {
-      "w": "organized",
-      "pos": "adj.",
-      "d": "有條理的",
-      "example": "Our teacher is very organized and plans everything early."
-    },
-    {
-      "w": "rehearsal",
+      "w": "hometown",
       "pos": "n.",
-      "d": "排練",
-      "example": "We have one more rehearsal before the show."
+      "d": "家鄉",
+      "example": "My hometown is famous for its night market."
     },
     {
-      "w": "microphone",
-      "pos": "n.",
-      "d": "麥克風",
-      "example": "Please speak closer to the microphone."
-    },
-    {
-      "w": "bravely",
-      "pos": "adv.",
-      "d": "勇敢地",
-      "example": "He bravely finished his speech after he made a mistake."
-    },
-    {
-      "w": "nervous",
+      "w": "harsh",
       "pos": "adj.",
-      "d": "緊張的",
-      "example": "I always feel nervous before a big test."
+      "d": "嚴峻的；嚴苛的",
+      "example": "Winter can be harsh in the mountains."
     },
     {
-      "w": "no matter",
+      "w": "expect",
+      "pos": "v.",
+      "d": "預期；期待",
+      "example": "I didn't expect the test to be so hard."
+    },
+    {
+      "w": "cram school",
       "pos": "phrase",
-      "d": "不論；無論",
-      "example": "No matter how hard it is, we will keep trying."
+      "d": "補習班",
+      "example": "Many students go to cram school after dinner."
     },
     {
-      "w": "prize",
+      "w": "adjustment",
       "pos": "n.",
-      "d": "獎品；獎項",
-      "example": "Our class hopes to win first prize."
+      "d": "適應；調整",
+      "example": "Moving to a new country takes a lot of adjustment."
+    },
+    {
+      "w": "homesick",
+      "pos": "adj.",
+      "d": "想家的",
+      "example": "She felt homesick during her first week abroad."
+    },
+    {
+      "w": "unfamiliar",
+      "pos": "adj.",
+      "d": "不熟悉的",
+      "example": "The menu looked unfamiliar, so he asked for help."
+    },
+    {
+      "w": "friendly",
+      "pos": "adj.",
+      "d": "友善的",
+      "example": "Our new classmate is very friendly to everyone."
+    },
+    {
+      "w": "partner",
+      "pos": "n.",
+      "d": "夥伴；搭檔",
+      "example": "Oliver chose me as his partner for the project."
+    },
+    {
+      "w": "curious",
+      "pos": "adj.",
+      "d": "好奇的",
+      "example": "Oliver is curious about Taiwanese culture."
+    },
+    {
+      "w": "traffic",
+      "pos": "n.",
+      "d": "交通；車流量",
+      "example": "The traffic in Taipei gets busy after school."
     }
   ],
   "grammar": [
-    "「be going to」表示事先計畫好的未來動作：be going to + 動詞原形，強調說話前就已經決定好的計畫，be 動詞依主詞變化(am/is/are)。例：We are going to have our final rehearsal tonight. / I'm going to be in charge of the lights.",
-    "關係代名詞 who / which（限定關係子句）：who 引導形容詞子句修飾「人」，在子句中做主詞；which 則用來修飾「事物」。例：My best friend, Tina, who plays the guitar really well, decided to sing. / The microphone, which was quite old, suddenly stopped working.",
-    "not only...but also 句型(對等句型)：連接兩個對等的動作或特質，表示「不僅...而且...」；當 not only 放在句首時，後面的子句需倒裝(助動詞提前)。例：Not only will they sing, but they will also dance during the chorus."
+    "比較級與最高級形容詞：短音節形容詞用「adj+er than」表比較、「the+adj+est」表最高級；較長的形容詞則用「more+adj+than」、「the most+adj」。例：The weather is colder than here. / The traffic is busier than he expected. / Winter is the harshest season of the year. / He is braver than most new students. / Oliver had become one of the friendliest people in our class。",
+    "used to + 原形動詞 vs. be/get used to + V-ing(或名詞)：「used to+原形」表示過去的習慣或狀態、現在已不再如此；「be/get used to+V-ing/名詞」則表示「習慣於」現在正在做的事。例：He used to ride his bike to school every day in Canada.(過去習慣，現在已不同) / He is slowly getting used to taking the MRT.(漸漸習慣現在的新生活)。",
+    "間接問句(Embedded Questions)：當 wh- 問句或 Yes/No 問句被包在另一句話中作為受詞子句時，子句內要還原為「主詞+動詞」的肯定句語序，不可倒裝；Yes/No 問句則用 if 或 whether 連接。例：I didn't know where he came from.(非 where did he come from) / He asked me if Taiwanese students usually go to cram school after regular classes."
   ],
   "sections": {
     "reading": [
       {
-        "q": "What event is the whole school getting ready for?",
+        "q": "Where does Oliver come from?",
         "opts": [
-          "A sports day",
-          "A talent show",
-          "A field trip",
-          "A science fair"
+          "The United States",
+          "Canada",
+          "Australia",
+          "the UK"
         ],
         "a": 1,
-        "ex": "文中第一句提到「Our school is going to hold a talent show next Friday」，所以是才藝表演。"
+        "ex": "文中提到「He comes from Canada」，所以 Oliver 來自加拿大。"
       },
       {
-        "q": "What job did the narrator choose to do for the show?",
+        "q": "How did Oliver use to go to school in Canada, and how does he go now?",
         "opts": [
-          "Singing with Tina",
-          "Dancing in the chorus",
-          "Helping backstage with lights and the microphone",
-          "Writing the schedule for Mr. Wang"
+          "He used to walk; now he rides a bike",
+          "He used to ride his bike; now he takes the MRT",
+          "He used to take the bus; now he walks",
+          "He used to drive; now he takes a taxi"
+        ],
+        "a": 1,
+        "ex": "文中提到「He used to ride his bike to school every day in Canada, but now he takes the MRT」，答案是以前騎腳踏車、現在搭捷運。"
+      },
+      {
+        "q": "What did Oliver ask the narrator about Taiwanese students?",
+        "opts": [
+          "Whether they like ice hockey",
+          "Whether they usually go to cram school after regular classes",
+          "Whether they ride the MRT every day",
+          "Whether they feel homesick"
+        ],
+        "a": 1,
+        "ex": "文中提到「he asked me if Taiwanese students usually go to cram school after regular classes」，答案是是否上補習班。"
+      },
+      {
+        "q": "What did Oliver and the narrator decide to do for their group project?",
+        "opts": [
+          "Play ice hockey together",
+          "Introduce both of their cultures",
+          "Visit a night market",
+          "Write a report about the MRT"
+        ],
+        "a": 1,
+        "ex": "文中提到「We decided to introduce both of our cultures」，答案是介紹兩人各自的文化。"
+      },
+      {
+        "q": "How does the narrator describe Oliver by the end of the week?",
+        "opts": [
+          "Shy and quiet",
+          "Homesick and sad",
+          "One of the friendliest people in the class",
+          "Too busy to make friends"
         ],
         "a": 2,
-        "ex": "文中提到「I offered to help backstage instead. I'm going to be in charge of the lights and the microphone.」，答案是負責燈光與麥克風。"
-      },
-      {
-        "q": "What problem happened during rehearsal yesterday?",
-        "opts": [
-          "Tina forgot the lyrics",
-          "The microphone stopped working",
-          "The lights went out",
-          "Mr. Wang canceled the rehearsal"
-        ],
-        "a": 1,
-        "ex": "文中寫到「the microphone...suddenly stopped working」，所以是麥克風故障。"
-      },
-      {
-        "q": "How did Tina react when the microphone broke?",
-        "opts": [
-          "She cried and left the stage",
-          "She stayed calm and kept singing bravely",
-          "She asked to change the song",
-          "She blamed her classmates"
-        ],
-        "a": 1,
-        "ex": "文中提到「she stayed calm and kept singing bravely」，表示她冷靜且勇敢地繼續唱完。"
-      },
-      {
-        "q": "What does the narrator believe about the experience, even if the class doesn't win?",
-        "opts": [
-          "Only winning matters in the end",
-          "Practicing was a waste of time",
-          "They will still remember it because it brought the class closer together",
-          "Next time they should choose a different group leader"
-        ],
-        "a": 2,
-        "ex": "文末提到「we will still remember this experience...because preparing for the show has brought our class closer together」，所以答案是即使沒贏，這段經歷仍有意義。"
+        "ex": "文末提到「Oliver had become one of the friendliest people in our class」，答案是他成為班上最友善的人之一。"
       }
     ],
     "grammar": [
       {
-        "q": "We ___ have our final rehearsal tonight before the big show. (事先已計畫好)",
+        "q": "The weather in Canada is much ___ than in Taiwan during winter.",
         "opts": [
-          "have",
-          "are going to have",
-          "having",
-          "will having"
+          "cold",
+          "colder",
+          "coldest",
+          "more cold"
         ],
         "a": 1,
-        "ex": "表示事先計劃好的未來動作要用 be going to + 動詞原形，故選 are going to have。"
+        "ex": "兩者比較要用比較級「adj+er than」，cold 是單音節形容詞，故選 colder。"
       },
       {
-        "q": "Tina, ___ sings and plays the guitar, will perform first.",
+        "q": "Winter is ___ season of the year in his hometown.",
         "opts": [
-          "which",
-          "who",
-          "whom",
-          "whose"
+          "harsh",
+          "harsher",
+          "the harshest",
+          "more harsh"
         ],
-        "a": 1,
-        "ex": "who 用來引導形容詞子句修飾「人」，在子句中做主詞，Tina 是人，故選 who。"
+        "a": 2,
+        "ex": "表示「最...」要用最高級「the+adj+est」，故選 the harshest。"
       },
       {
-        "q": "Choose the sentence that correctly uses \"not only...but also\".",
+        "q": "Oliver ___ ride his bike to school in Canada, but now he takes the MRT.",
         "opts": [
-          "Not only they will sing, but also they will dance.",
-          "Not only will they sing, but they will also dance.",
-          "Not only sing they will, but also dance.",
-          "Not only they sing, but will also dance."
+          "is used to",
+          "used to",
+          "is using to",
+          "use to"
         ],
         "a": 1,
-        "ex": "not only 放在句首時，後面的子句要倒裝，把助動詞(will)移到主詞前面，故選 B：Not only will they sing, but they will also dance。"
+        "ex": "「used to+原形動詞」表示過去的習慣、現在已不再如此，故選 used to。"
       },
       {
-        "q": "Choose the correct sentence.",
+        "q": "He is slowly ___ taking the MRT every day in Taipei.",
         "opts": [
-          "The microphone, who stopped working, was very old.",
-          "The microphone, which stopped working, was very old.",
-          "The microphone, whom stopped working, was very old.",
-          "The microphone, whose stopped working, was very old."
+          "used to",
+          "getting used to",
+          "use to",
+          "get use to"
         ],
         "a": 1,
-        "ex": "which 用來引導形容詞子句修飾「事物」，microphone 是物品不是人，故選 which 而非 who。"
+        "ex": "「get used to+V-ing」表示漸漸習慣現在的事，故選 getting used to。"
       },
       {
-        "q": "Which sentence best shows a plan that was decided before now, not a sudden decision?",
+        "q": "Choose the sentence with the correct word order for an embedded question.",
         "opts": [
-          "I will help backstage.",
-          "I am going to help backstage.",
-          "I help backstage.",
-          "I helped backstage."
+          "I didn't know where did he come from.",
+          "I didn't know where he came from.",
+          "I didn't know where came he from.",
+          "I didn't know from where he did come."
         ],
         "a": 1,
-        "ex": "be going to 強調「事先計畫好」的未來動作，比臨時決定的 will 更適合描述提前安排好的計畫，故選 B。"
+        "ex": "間接問句中子句要還原為「主詞+動詞」的肯定句語序，不可倒裝，故選 I didn't know where he came from。"
       }
     ],
     "vocab": [
       {
-        "q": "Which word means \"負責\"?",
+        "q": "Which word means \"交換學生\"?",
         "opts": [
-          "rehearsal",
-          "in charge of",
-          "backstage",
-          "nervous"
+          "partner",
+          "exchange student",
+          "hometown",
+          "cram school"
         ],
         "a": 1,
-        "ex": "in charge of 意思是「負責」，例如 in charge of the lights(負責燈光)。"
+        "ex": "exchange student 意思是「交換學生」，故選此答案。"
       },
       {
-        "q": "The dancers waited ___ before the show began.",
+        "q": "She felt ___ during her first week studying abroad.",
         "opts": [
-          "chorus",
-          "backstage",
-          "microphone",
-          "semester"
+          "curious",
+          "friendly",
+          "homesick",
+          "harsh"
         ],
-        "a": 1,
-        "ex": "backstage 意思是「後台」，表演者在後台等待上場，故選 backstage。"
+        "a": 2,
+        "ex": "homesick 意思是「想家的」，第一週在國外容易想家，故選 homesick。"
       },
       {
-        "q": "She speaks into the ___ so everyone in the hall can hear her.",
+        "q": "Moving to a new country takes a lot of ___.",
         "opts": [
-          "chorus",
-          "microphone",
-          "talent",
-          "rehearsal"
-        ],
-        "a": 1,
-        "ex": "microphone 是「麥克風」，用來放大聲音讓大家聽到，故選 microphone。"
-      },
-      {
-        "q": "Which word means \"勇敢地\"?",
-        "opts": [
-          "bravely",
-          "nervous",
-          "organized",
-          "semester"
+          "adjustment",
+          "traffic",
+          "partner",
+          "expect"
         ],
         "a": 0,
-        "ex": "bravely 是副詞，意思是「勇敢地」，故選 bravely。"
+        "ex": "adjustment 意思是「適應；調整」，搬到新國家需要時間適應，故選 adjustment。"
       },
       {
-        "q": "We have one more ___ before the real performance on Friday.",
+        "q": "Which word means \"不熟悉的\"?",
         "opts": [
-          "semester",
-          "rehearsal",
-          "prize",
-          "talent"
+          "unfamiliar",
+          "curious",
+          "friendly",
+          "harsh"
         ],
-        "a": 1,
-        "ex": "rehearsal 意思是「排練」，表演前通常會多次排練，故選 rehearsal。"
+        "a": 0,
+        "ex": "unfamiliar 意思是「不熟悉的」，故選此答案。"
+      },
+      {
+        "q": "The ___ in Taipei gets very busy after school ends.",
+        "opts": [
+          "hometown",
+          "partner",
+          "traffic",
+          "adjustment"
+        ],
+        "a": 2,
+        "ex": "traffic 意思是「交通；車流量」，下課後交通容易繁忙，故選 traffic。"
       }
     ]
   }
