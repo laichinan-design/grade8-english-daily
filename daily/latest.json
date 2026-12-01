@@ -1,259 +1,49 @@
 {
-  "date": "2026-11-30",
-  "title": "A New Exchange Student in Our Class",
+  "date": "2026-12-01",
+  "title": "A Saturday Night at the Market",
   "level": "國中二~三年級 (Grade 8-9)",
   "note": "",
-  "passage": "Last Monday, a new exchange student named Oliver joined our class. He comes from Canada, and this is his first time staying in Taiwan for a whole semester.\nAt first, I didn't know where he came from, so I asked him a lot of questions during lunch. Oliver told me that the weather in his hometown is much colder than here, and the winter there is the harshest season of the year.\nHe used to ride his bike to school every day in Canada, but now he takes the MRT and is slowly getting used to it, because the traffic in Taipei is busier than he expected.\nOliver seems curious about everything. He wonders why so many students stay at school until five o'clock, and he asked me if Taiwanese students usually go to cram school after regular classes. I explained that studying hard is quite common here, especially before big exams.\nYesterday, our teacher paired us up for a group project, and Oliver chose me as his partner. We decided to introduce both of our cultures. I told him about traditional Taiwanese snacks, and he shared stories about ice hockey, which is the most popular sport in his country.\nAlthough Oliver sometimes feels homesick, he said making new friends here has made the adjustment easier. Even unfamiliar food doesn't scare him, and I think he is braver than most new students because he isn't afraid to speak up in class.\nBy the end of the week, Oliver had become one of the friendliest people in our class, and I was glad that I asked him those questions on the very first day.",
+  "passage": "Last Saturday evening, Amy and her younger brother Tom took a bus to the night market downtown. The market was already crowded when they arrived, and delicious smells filled the air. Dozens of small stalls sold everything from grilled squid to fried chicken. Tom wanted to try the stinky tofu, but Amy preferred something milder.\n\n\"Let's get a few skewers first,\" Amy said. \"Then we can decide what else to eat.\"\n\nAt one stall, an old man was selling fresh fruit. He recommended the mango because it was in season and only cost a little money. While Amy was talking to the fruit seller, Tom was watching a street performer nearby.\n\nAt another stall, a young woman was grilling corn over hot coals. The smoke made it taste even better. Tom finally chose a bowl of spicy noodles. \"This isn't too spicy for me,\" he said proudly, though his face turned red after a few bites. Amy laughed and gave him some water.\n\nBefore going home, they found a stall that sold handmade bags. The owner gave them a bargain because they were her last customers of the night. Amy only had a little allowance left, so she chose a simple snack instead and saved the rest of her money.\n\nBy the time they got home, both of them were full and happy. They agreed that visiting the night market was one of the best ways to spend a weekend evening together.",
   "vocab": [
-    {
-      "w": "exchange student",
-      "pos": "phrase",
-      "d": "交換學生",
-      "example": "Oliver is an exchange student from Canada."
-    },
-    {
-      "w": "hometown",
-      "pos": "n.",
-      "d": "家鄉",
-      "example": "My hometown is famous for its night market."
-    },
-    {
-      "w": "harsh",
-      "pos": "adj.",
-      "d": "嚴峻的；嚴苛的",
-      "example": "Winter can be harsh in the mountains."
-    },
-    {
-      "w": "expect",
-      "pos": "v.",
-      "d": "預期；期待",
-      "example": "I didn't expect the test to be so hard."
-    },
-    {
-      "w": "cram school",
-      "pos": "phrase",
-      "d": "補習班",
-      "example": "Many students go to cram school after dinner."
-    },
-    {
-      "w": "adjustment",
-      "pos": "n.",
-      "d": "適應；調整",
-      "example": "Moving to a new country takes a lot of adjustment."
-    },
-    {
-      "w": "homesick",
-      "pos": "adj.",
-      "d": "想家的",
-      "example": "She felt homesick during her first week abroad."
-    },
-    {
-      "w": "unfamiliar",
-      "pos": "adj.",
-      "d": "不熟悉的",
-      "example": "The menu looked unfamiliar, so he asked for help."
-    },
-    {
-      "w": "friendly",
-      "pos": "adj.",
-      "d": "友善的",
-      "example": "Our new classmate is very friendly to everyone."
-    },
-    {
-      "w": "partner",
-      "pos": "n.",
-      "d": "夥伴；搭檔",
-      "example": "Oliver chose me as his partner for the project."
-    },
-    {
-      "w": "curious",
-      "pos": "adj.",
-      "d": "好奇的",
-      "example": "Oliver is curious about Taiwanese culture."
-    },
-    {
-      "w": "traffic",
-      "pos": "n.",
-      "d": "交通；車流量",
-      "example": "The traffic in Taipei gets busy after school."
-    }
+    {"w": "stall", "pos": "n.", "d": "攤位", "example": "The fruit stall was next to the noodle shop."},
+    {"w": "crowded", "pos": "adj.", "d": "擁擠的", "example": "The night market gets very crowded on weekends."},
+    {"w": "delicious", "pos": "adj.", "d": "美味的", "example": "The grilled corn smelled delicious."},
+    {"w": "grilled", "pos": "adj.", "d": "烤的", "example": "We ordered grilled squid for dinner."},
+    {"w": "fried", "pos": "adj.", "d": "炸的", "example": "Fried chicken is Tom's favorite snack."},
+    {"w": "recommend", "pos": "v.", "d": "推薦", "example": "The seller recommended the fresh mango."},
+    {"w": "fresh", "pos": "adj.", "d": "新鮮的", "example": "The fruit at this stall is always fresh."},
+    {"w": "spicy", "pos": "adj.", "d": "辣的", "example": "He couldn't finish the spicy noodles."},
+    {"w": "portion", "pos": "n.", "d": "一份;份量", "example": "A small portion of mango was enough for both of them."},
+    {"w": "bargain", "pos": "n.", "d": "便宜貨;划算的交易", "example": "She got a bargain on the handmade bag."},
+    {"w": "snack", "pos": "n.", "d": "點心;零食", "example": "They bought a snack before going home."},
+    {"w": "allowance", "pos": "n.", "d": "零用錢", "example": "Tom spent half of his allowance at the market."}
   ],
   "grammar": [
-    "比較級與最高級形容詞：短音節形容詞用「adj+er than」表比較、「the+adj+est」表最高級；較長的形容詞則用「more+adj+than」、「the most+adj」。例：The weather is colder than here. / The traffic is busier than he expected. / Winter is the harshest season of the year. / He is braver than most new students. / Oliver had become one of the friendliest people in our class。",
-    "used to + 原形動詞 vs. be/get used to + V-ing(或名詞)：「used to+原形」表示過去的習慣或狀態、現在已不再如此；「be/get used to+V-ing/名詞」則表示「習慣於」現在正在做的事。例：He used to ride his bike to school every day in Canada.(過去習慣，現在已不同) / He is slowly getting used to taking the MRT.(漸漸習慣現在的新生活)。",
-    "間接問句(Embedded Questions)：當 wh- 問句或 Yes/No 問句被包在另一句話中作為受詞子句時，子句內要還原為「主詞+動詞」的肯定句語序，不可倒裝；Yes/No 問句則用 if 或 whether 連接。例：I didn't know where he came from.(非 where did he come from) / He asked me if Taiwanese students usually go to cram school after regular classes."
+    "可數/不可數量詞 a few / a little：a few + 可數名詞複數，表示「一些、幾個」；a little + 不可數名詞，表示「一些、一點」。例：She bought a few skewers. / He only had a little allowance left.",
+    "動詞+to V 與 動詞+V-ing：want、decide、choose 等動詞後面接 to V(不定詞)；enjoy、finish 等動詞後面須接 V-ing(動名詞)。例：Tom wanted to try the stinky tofu. / They enjoyed walking around the market.",
+    "過去進行式 (was/were + V-ing)：表示過去某個時間點正在進行的動作，常與 while/when 連用，描述兩個同時發生的過去動作。例：While Amy was talking to the fruit seller, Tom was watching a street performer."
   ],
   "sections": {
     "reading": [
-      {
-        "q": "Where does Oliver come from?",
-        "opts": [
-          "The United States",
-          "Canada",
-          "Australia",
-          "the UK"
-        ],
-        "a": 1,
-        "ex": "文中提到「He comes from Canada」，所以 Oliver 來自加拿大。"
-      },
-      {
-        "q": "How did Oliver use to go to school in Canada, and how does he go now?",
-        "opts": [
-          "He used to walk; now he rides a bike",
-          "He used to ride his bike; now he takes the MRT",
-          "He used to take the bus; now he walks",
-          "He used to drive; now he takes a taxi"
-        ],
-        "a": 1,
-        "ex": "文中提到「He used to ride his bike to school every day in Canada, but now he takes the MRT」，答案是以前騎腳踏車、現在搭捷運。"
-      },
-      {
-        "q": "What did Oliver ask the narrator about Taiwanese students?",
-        "opts": [
-          "Whether they like ice hockey",
-          "Whether they usually go to cram school after regular classes",
-          "Whether they ride the MRT every day",
-          "Whether they feel homesick"
-        ],
-        "a": 1,
-        "ex": "文中提到「he asked me if Taiwanese students usually go to cram school after regular classes」，答案是是否上補習班。"
-      },
-      {
-        "q": "What did Oliver and the narrator decide to do for their group project?",
-        "opts": [
-          "Play ice hockey together",
-          "Introduce both of their cultures",
-          "Visit a night market",
-          "Write a report about the MRT"
-        ],
-        "a": 1,
-        "ex": "文中提到「We decided to introduce both of our cultures」，答案是介紹兩人各自的文化。"
-      },
-      {
-        "q": "How does the narrator describe Oliver by the end of the week?",
-        "opts": [
-          "Shy and quiet",
-          "Homesick and sad",
-          "One of the friendliest people in the class",
-          "Too busy to make friends"
-        ],
-        "a": 2,
-        "ex": "文末提到「Oliver had become one of the friendliest people in our class」，答案是他成為班上最友善的人之一。"
-      }
+      {"q": "Where did Amy and Tom go last Saturday evening?", "opts": ["To a movie theater", "To the night market downtown", "To their grandmother's house", "To a shopping mall"], "a": 1, "ex": "文中第一句提到他們搭公車去市中心的夜市 (the night market downtown)。"},
+      {"q": "Why did the old man recommend the mango?", "opts": ["It was the cheapest fruit", "It was in season and inexpensive", "It was imported from abroad", "It was the only fruit left"], "a": 1, "ex": "文中提到「He recommended the mango because it was in season and only cost a little money.」意思是芒果正值產季且便宜。"},
+      {"q": "What was Tom doing while Amy was talking to the fruit seller?", "opts": ["Buying handmade bags", "Eating spicy noodles", "Watching a street performer", "Drinking water"], "a": 2, "ex": "文中提到「While Amy was talking to the fruit seller, Tom was watching a street performer nearby.」"},
+      {"q": "What can we guess about Tom's noodles from the story?", "opts": ["They were not spicy at all", "They were actually quite spicy", "They were too cold to eat", "They were sold out"], "a": 1, "ex": "雖然 Tom 說「This isn't too spicy for me」，但吃完幾口後臉就紅了，暗示麵其實很辣。"},
+      {"q": "Why did Amy choose a simple snack instead of a handmade bag?", "opts": ["She didn't like the bags", "She only had a little allowance left", "The bags were sold out", "Tom wanted the snack instead"], "a": 1, "ex": "文中提到「Amy only had a little allowance left, so she chose a simple snack instead.」"}
     ],
     "grammar": [
-      {
-        "q": "The weather in Canada is much ___ than in Taiwan during winter.",
-        "opts": [
-          "cold",
-          "colder",
-          "coldest",
-          "more cold"
-        ],
-        "a": 1,
-        "ex": "兩者比較要用比較級「adj+er than」，cold 是單音節形容詞，故選 colder。"
-      },
-      {
-        "q": "Winter is ___ season of the year in his hometown.",
-        "opts": [
-          "harsh",
-          "harsher",
-          "the harshest",
-          "more harsh"
-        ],
-        "a": 2,
-        "ex": "表示「最...」要用最高級「the+adj+est」，故選 the harshest。"
-      },
-      {
-        "q": "Oliver ___ ride his bike to school in Canada, but now he takes the MRT.",
-        "opts": [
-          "is used to",
-          "used to",
-          "is using to",
-          "use to"
-        ],
-        "a": 1,
-        "ex": "「used to+原形動詞」表示過去的習慣、現在已不再如此，故選 used to。"
-      },
-      {
-        "q": "He is slowly ___ taking the MRT every day in Taipei.",
-        "opts": [
-          "used to",
-          "getting used to",
-          "use to",
-          "get use to"
-        ],
-        "a": 1,
-        "ex": "「get used to+V-ing」表示漸漸習慣現在的事，故選 getting used to。"
-      },
-      {
-        "q": "Choose the sentence with the correct word order for an embedded question.",
-        "opts": [
-          "I didn't know where did he come from.",
-          "I didn't know where he came from.",
-          "I didn't know where came he from.",
-          "I didn't know from where he did come."
-        ],
-        "a": 1,
-        "ex": "間接問句中子句要還原為「主詞+動詞」的肯定句語序，不可倒裝，故選 I didn't know where he came from。"
-      }
+      {"q": "She bought ___ skewers at the stall.", "opts": ["a little", "much", "a few", "little"], "a": 2, "ex": "skewers 為可數名詞複數，須搭配 a few，意為「一些、幾串」。"},
+      {"q": "He only had ___ money left, so he couldn't buy the bag.", "opts": ["a few", "many", "a little", "few"], "a": 2, "ex": "money 為不可數名詞，須搭配 a little，意為「一點」。"},
+      {"q": "Tom wanted ___ the stinky tofu.", "opts": ["try", "trying", "to try", "tries"], "a": 2, "ex": "want 後面須接 to V(不定詞)，故選 to try。"},
+      {"q": "They enjoyed ___ around the market.", "opts": ["walk", "to walk", "walked", "walking"], "a": 3, "ex": "enjoy 後面須接 V-ing(動名詞)，故選 walking。"},
+      {"q": "While Amy ___ to the fruit seller, Tom was watching a street performer.", "opts": ["talk", "talks", "was talking", "talked"], "a": 2, "ex": "過去進行式 (was/were + V-ing) 表示過去某時間點正在進行的動作，常與 while 連用，故選 was talking。"}
     ],
     "vocab": [
-      {
-        "q": "Which word means \"交換學生\"?",
-        "opts": [
-          "partner",
-          "exchange student",
-          "hometown",
-          "cram school"
-        ],
-        "a": 1,
-        "ex": "exchange student 意思是「交換學生」，故選此答案。"
-      },
-      {
-        "q": "She felt ___ during her first week studying abroad.",
-        "opts": [
-          "curious",
-          "friendly",
-          "homesick",
-          "harsh"
-        ],
-        "a": 2,
-        "ex": "homesick 意思是「想家的」，第一週在國外容易想家，故選 homesick。"
-      },
-      {
-        "q": "Moving to a new country takes a lot of ___.",
-        "opts": [
-          "adjustment",
-          "traffic",
-          "partner",
-          "expect"
-        ],
-        "a": 0,
-        "ex": "adjustment 意思是「適應；調整」，搬到新國家需要時間適應，故選 adjustment。"
-      },
-      {
-        "q": "Which word means \"不熟悉的\"?",
-        "opts": [
-          "unfamiliar",
-          "curious",
-          "friendly",
-          "harsh"
-        ],
-        "a": 0,
-        "ex": "unfamiliar 意思是「不熟悉的」，故選此答案。"
-      },
-      {
-        "q": "The ___ in Taipei gets very busy after school ends.",
-        "opts": [
-          "hometown",
-          "partner",
-          "traffic",
-          "adjustment"
-        ],
-        "a": 2,
-        "ex": "traffic 意思是「交通；車流量」，下課後交通容易繁忙，故選 traffic。"
-      }
+      {"q": "The market was very ___ on Saturday night, so they had to walk slowly.", "opts": ["crowded", "fresh", "spicy", "delicious"], "a": 0, "ex": "crowded 意為「擁擠的」，符合人多需慢走的情境。"},
+      {"q": "The old man ___ the mango because it was in season.", "opts": ["fried", "recommended", "bargained", "portioned"], "a": 1, "ex": "recommend 意為「推薦」，符合句意。"},
+      {"q": "What does \"allowance\" mean in this passage?", "opts": ["獎金", "零用錢", "折扣", "份量"], "a": 1, "ex": "allowance 指父母定期給孩子花用的「零用錢」。"},
+      {"q": "The noodles were too ___ for some people to finish.", "opts": ["fresh", "spicy", "crowded", "delicious"], "a": 1, "ex": "spicy 意為「辣的」，符合麵太辣以致吃不完的情境。"},
+      {"q": "Which word means \"a good deal\" (划算的交易)?", "opts": ["snack", "stall", "portion", "bargain"], "a": 3, "ex": "bargain 指「划算的交易、便宜貨」。"}
     ]
   }
 }
