@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "title": "Sports Day and the Relay Race",
+  "level": "國中二~三年級 (Grade 8-9)",
+  "note": "",
+  "passage": "Last Friday was Sports Day at Zhongshan Junior High School, and the whole school gathered on the playground early in the morning. Mia and her classmates had been practicing for the 4x100-meter relay race for two weeks, and everyone was both excited and nervous.\n\n\"You should drink some water before the race,\" Mia's teacher reminded the team. \"You'll run better if you aren't thirsty.\"\n\nWhen the race finally started, Mia's class was running faster than any other class on the field. Her teammate Jason was the fastest runner in the whole grade, and he passed the baton to Mia smoothly. Mia ran as hard as she could, but a girl from Class 2 was slightly quicker than her.\n\nIn the end, Mia's class finished in second place, just one second behind the winning team. Some students looked disappointed, but their teacher smiled and said, \"A silver medal is still something to be proud of. You worked harder than last year, and that's what matters most.\"\n\nAfter the race, the students cheered for every team, even the ones that finished last. Jason twisted his ankle near the finish line, so a teacher quickly brought a bandage and helped him sit down. \"You shouldn't walk on it yet,\" the school nurse said kindly.\n\nBy the end of the day, everyone was exhausted but happy. Mia realized that sports day wasn't only about winning; it was also about teamwork, effort, and encouraging each other until the very last race.",
+  "vocab": [
+    {"w": "relay race", "pos": "n.", "d": "接力賽", "example": "The relay race was the most exciting event of the day."},
+    {"w": "practice", "pos": "v.", "d": "練習", "example": "The team practiced every afternoon before the race."},
+    {"w": "nervous", "pos": "adj.", "d": "緊張的", "example": "Mia felt nervous before the race started."},
+    {"w": "teammate", "pos": "n.", "d": "隊友", "example": "Jason is Mia's teammate in the relay race."},
+    {"w": "baton", "pos": "n.", "d": "(接力賽的)接力棒", "example": "Jason passed the baton to Mia smoothly."},
+    {"w": "slightly", "pos": "adv.", "d": "稍微地", "example": "The other runner was slightly faster than Mia."},
+    {"w": "disappointed", "pos": "adj.", "d": "失望的", "example": "Some students felt disappointed about second place."},
+    {"w": "proud", "pos": "adj.", "d": "自豪的", "example": "Their teacher said they should be proud of themselves."},
+    {"w": "cheer", "pos": "v.", "d": "歡呼;加油", "example": "The students cheered for every team on the field."},
+    {"w": "twist", "pos": "v.", "d": "扭傷", "example": "Jason twisted his ankle near the finish line."},
+    {"w": "bandage", "pos": "n.", "d": "繃帶", "example": "The nurse wrapped a bandage around his ankle."},
+    {"w": "exhausted", "pos": "adj.", "d": "疲憊不堪的", "example": "Everyone was exhausted after the long race."},
+    {"w": "encourage", "pos": "v.", "d": "鼓勵", "example": "The teacher encouraged the students to keep trying."}
+  ],
+  "grammar": [
+    "比較級與最高級 (comparative & superlative adjectives)：形容詞比較級 + than 表示「比...更...」；最高級 (the + -est/most) 表示「最...」。例：The other runner was slightly quicker than Mia. / Jason was the fastest runner in the whole grade.",
+    "情態動詞 should / shouldn't 表建議或忠告：should + 原形動詞表示「應該」，shouldn't 表示「不應該」。例：You should drink some water before the race. / You shouldn't walk on it yet.",
+    "as + 形容詞/副詞 + as 表示「和...一樣」：常見用法 as hard as one can，表示「盡可能地...」。例：Mia ran as hard as she could."
+  ],
+  "sections": {
+    "reading": [
+      {"q": "What event were Mia and her classmates practicing for?", "opts": ["The high jump", "The 4x100-meter relay race", "The swimming race", "The basketball game"], "a": 1, "ex": "文中提到 Mia 和同學已經為 4x100 公尺接力賽練習兩週。"},
+      {"q": "Why did the teacher remind the team to drink water?", "opts": ["Because the weather was very hot", "Because they would run better if they weren't thirsty", "Because the race was delayed", "Because water was free that day"], "a": 1, "ex": "老師說「You'll run better if you aren't thirsty.」提醒喝水才能跑得更好。"},
+      {"q": "What happened right before Mia received the baton?", "opts": ["Jason twisted his ankle", "Jason passed the baton to her smoothly", "Mia dropped the baton", "The race was stopped"], "a": 1, "ex": "文中提到「he passed the baton to Mia smoothly」。"},
+      {"q": "How did Mia's class place in the relay race?", "opts": ["First place", "Second place, one second behind the winner", "Last place", "They did not finish"], "a": 1, "ex": "文中提到「Mia's class finished in second place, just one second behind the winning team.」"},
+      {"q": "What did the school nurse tell Jason to do?", "opts": ["Keep running", "Not walk on his ankle yet", "Go home immediately", "Drink more water"], "a": 1, "ex": "校護說「You shouldn't walk on it yet.」提醒 Jason 腳踝還不能走路。"}
+    ],
+    "grammar": [
+      {"q": "Jason was ___ runner in the whole grade.", "opts": ["fast", "faster", "the fastest", "more fast"], "a": 2, "ex": "搭配「in the whole grade」表示範圍最大，須用最高級 the fastest。"},
+      {"q": "The girl from Class 2 was slightly ___ than Mia.", "opts": ["quick", "quicker", "the quickest", "most quick"], "a": 1, "ex": "slightly + 比較級，表示「稍微...一點」，故選 quicker。"},
+      {"q": "You ___ drink some water before the race.", "opts": ["should", "shouldn't", "must not", "can't"], "a": 0, "ex": "should 表建議「應該」，故選 should。"},
+      {"q": "You ___ walk on your ankle yet; it needs to rest.", "opts": ["should", "shouldn't", "have to", "can"], "a": 1, "ex": "shouldn't 表「不應該」，符合腳踝受傷還不能走路的情境。"},
+      {"q": "Mia ran as hard ___ she could.", "opts": ["than", "that", "as", "so"], "a": 2, "ex": "as + 形容詞/副詞 + as 表示「和...一樣」，as hard as she could 意為「盡她所能地」。"}
+    ],
+    "vocab": [
+      {"q": "Choose the word that means \"隊友\".", "opts": ["athlete", "teammate", "stranger", "coach"], "a": 1, "ex": "teammate 意為「隊友」。"},
+      {"q": "The students ___ for every team, even the ones that finished last.", "opts": ["cheered", "twisted", "practiced", "bandaged"], "a": 0, "ex": "cheer 意為「歡呼、加油」，符合句意。"},
+      {"q": "What does \"exhausted\" mean?", "opts": ["興奮的", "疲憊不堪的", "緊張的", "失望的"], "a": 1, "ex": "exhausted 意為「疲憊不堪的」。"},
+      {"q": "Jason ___ his ankle near the finish line.", "opts": ["twisted", "cheered", "encouraged", "practiced"], "a": 0, "ex": "twist 意為「扭傷」，符合腳踝受傷的情境。"},
+      {"q": "Which word best completes: \"The nurse wrapped a ___ around his ankle.\"", "opts": ["baton", "bandage", "medal", "relay"], "a": 1, "ex": "bandage 意為「繃帶」。"}
+    ]
+  }
+}
